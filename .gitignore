@@ -1,0 +1,16 @@
+env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/Lib/
+env/Scripts/
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
+_site/
+/.pytest_cache/
+*.log
